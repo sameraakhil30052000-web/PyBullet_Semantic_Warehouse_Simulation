@@ -1,0 +1,25 @@
+running egg_info
+writing ../../build/warehouse_robot_task/warehouse_robot_task.egg-info/PKG-INFO
+writing dependency_links to ../../build/warehouse_robot_task/warehouse_robot_task.egg-info/dependency_links.txt
+writing entry points to ../../build/warehouse_robot_task/warehouse_robot_task.egg-info/entry_points.txt
+writing requirements to ../../build/warehouse_robot_task/warehouse_robot_task.egg-info/requires.txt
+writing top-level names to ../../build/warehouse_robot_task/warehouse_robot_task.egg-info/top_level.txt
+reading manifest file '../../build/warehouse_robot_task/warehouse_robot_task.egg-info/SOURCES.txt'
+writing manifest file '../../build/warehouse_robot_task/warehouse_robot_task.egg-info/SOURCES.txt'
+running build
+running build_py
+copying warehouse_robot_task/warehouse_mission.py -> /home/user/ros2_ws/build/warehouse_robot_task/build/lib/warehouse_robot_task
+copying warehouse_robot_task/__init__.py -> /home/user/ros2_ws/build/warehouse_robot_task/build/lib/warehouse_robot_task
+running install
+running install_lib
+copying /home/user/ros2_ws/build/warehouse_robot_task/build/lib/warehouse_robot_task/warehouse_mission.py -> /home/user/ros2_ws/install/warehouse_robot_task/lib/python3.10/site-packages/warehouse_robot_task
+byte-compiling /home/user/ros2_ws/install/warehouse_robot_task/lib/python3.10/site-packages/warehouse_robot_task/warehouse_mission.py to warehouse_mission.cpython-310.pyc
+running install_data
+copying resource/warehouse_robot_task -> /home/user/ros2_ws/install/warehouse_robot_task/share/ament_index/resource_index/packages
+copying package.xml -> /home/user/ros2_ws/install/warehouse_robot_task/share/warehouse_robot_task
+running install_egg_info
+removing '/home/user/ros2_ws/install/warehouse_robot_task/lib/python3.10/site-packages/warehouse_robot_task-0.0.0-py3.10.egg-info' (and everything under it)
+Copying ../../build/warehouse_robot_task/warehouse_robot_task.egg-info to /home/user/ros2_ws/install/warehouse_robot_task/lib/python3.10/site-packages/warehouse_robot_task-0.0.0-py3.10.egg-info
+running install_scripts
+Installing warehouse_mission script to /home/user/ros2_ws/install/warehouse_robot_task/lib/warehouse_robot_task
+writing list of installed files to '/home/user/ros2_ws/build/warehouse_robot_task/install.log'

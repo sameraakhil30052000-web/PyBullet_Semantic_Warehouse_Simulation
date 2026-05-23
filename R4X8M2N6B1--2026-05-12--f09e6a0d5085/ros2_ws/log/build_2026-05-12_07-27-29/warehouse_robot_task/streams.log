@@ -1,0 +1,33 @@
+[0.808s] Invoking command in '/home/user/ros2_ws/src/warehouse_robot_task': PYTHONPATH=/home/user/ros2_ws/build/warehouse_robot_task/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/user/ros2_ws/install/warehouse_robot_task/lib/python3.10/site-packages:${PYTHONPATH} _=/usr/bin/env /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/warehouse_robot_task build --build-base /home/user/ros2_ws/build/warehouse_robot_task/build install --record /home/user/ros2_ws/build/warehouse_robot_task/install.log --single-version-externally-managed install_data
+[1.087s] running egg_info
+[1.106s] creating ../../build/warehouse_robot_task/warehouse_robot_task.egg-info
+[1.106s] writing ../../build/warehouse_robot_task/warehouse_robot_task.egg-info/PKG-INFO
+[1.106s] writing dependency_links to ../../build/warehouse_robot_task/warehouse_robot_task.egg-info/dependency_links.txt
+[1.107s] writing entry points to ../../build/warehouse_robot_task/warehouse_robot_task.egg-info/entry_points.txt
+[1.107s] writing requirements to ../../build/warehouse_robot_task/warehouse_robot_task.egg-info/requires.txt
+[1.107s] writing top-level names to ../../build/warehouse_robot_task/warehouse_robot_task.egg-info/top_level.txt
+[1.107s] writing manifest file '../../build/warehouse_robot_task/warehouse_robot_task.egg-info/SOURCES.txt'
+[1.147s] reading manifest file '../../build/warehouse_robot_task/warehouse_robot_task.egg-info/SOURCES.txt'
+[1.148s] writing manifest file '../../build/warehouse_robot_task/warehouse_robot_task.egg-info/SOURCES.txt'
+[1.148s] running build
+[1.148s] running build_py
+[1.148s] creating /home/user/ros2_ws/build/warehouse_robot_task/build/lib/warehouse_robot_task
+[1.148s] copying warehouse_robot_task/warehouse_mission.py -> /home/user/ros2_ws/build/warehouse_robot_task/build/lib/warehouse_robot_task
+[1.149s] copying warehouse_robot_task/__init__.py -> /home/user/ros2_ws/build/warehouse_robot_task/build/lib/warehouse_robot_task
+[1.149s] running install
+[1.154s] running install_lib
+[1.172s] creating /home/user/ros2_ws/install/warehouse_robot_task/lib/python3.10/site-packages/warehouse_robot_task
+[1.173s] copying /home/user/ros2_ws/build/warehouse_robot_task/build/lib/warehouse_robot_task/warehouse_mission.py -> /home/user/ros2_ws/install/warehouse_robot_task/lib/python3.10/site-packages/warehouse_robot_task
+[1.173s] copying /home/user/ros2_ws/build/warehouse_robot_task/build/lib/warehouse_robot_task/__init__.py -> /home/user/ros2_ws/install/warehouse_robot_task/lib/python3.10/site-packages/warehouse_robot_task
+[1.173s] byte-compiling /home/user/ros2_ws/install/warehouse_robot_task/lib/python3.10/site-packages/warehouse_robot_task/warehouse_mission.py to warehouse_mission.cpython-310.pyc
+[1.173s] byte-compiling /home/user/ros2_ws/install/warehouse_robot_task/lib/python3.10/site-packages/warehouse_robot_task/__init__.py to __init__.cpython-310.pyc
+[1.174s] running install_data
+[1.174s] creating /home/user/ros2_ws/install/warehouse_robot_task/share/ament_index/resource_index/packages
+[1.174s] copying resource/warehouse_robot_task -> /home/user/ros2_ws/install/warehouse_robot_task/share/ament_index/resource_index/packages
+[1.174s] copying package.xml -> /home/user/ros2_ws/install/warehouse_robot_task/share/warehouse_robot_task
+[1.174s] running install_egg_info
+[1.196s] Copying ../../build/warehouse_robot_task/warehouse_robot_task.egg-info to /home/user/ros2_ws/install/warehouse_robot_task/lib/python3.10/site-packages/warehouse_robot_task-0.0.0-py3.10.egg-info
+[1.196s] running install_scripts
+[1.235s] Installing warehouse_mission script to /home/user/ros2_ws/install/warehouse_robot_task/lib/warehouse_robot_task
+[1.235s] writing list of installed files to '/home/user/ros2_ws/build/warehouse_robot_task/install.log'
+[1.259s] Invoked command in '/home/user/ros2_ws/src/warehouse_robot_task' returned '0': PYTHONPATH=/home/user/ros2_ws/build/warehouse_robot_task/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/user/ros2_ws/install/warehouse_robot_task/lib/python3.10/site-packages:${PYTHONPATH} _=/usr/bin/env /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/warehouse_robot_task build --build-base /home/user/ros2_ws/build/warehouse_robot_task/build install --record /home/user/ros2_ws/build/warehouse_robot_task/install.log --single-version-externally-managed install_data

@@ -1,0 +1,16 @@
+package.xml
+setup.cfg
+setup.py
+../../build/warehouse_robot_task/warehouse_robot_task.egg-info/PKG-INFO
+../../build/warehouse_robot_task/warehouse_robot_task.egg-info/SOURCES.txt
+../../build/warehouse_robot_task/warehouse_robot_task.egg-info/dependency_links.txt
+../../build/warehouse_robot_task/warehouse_robot_task.egg-info/entry_points.txt
+../../build/warehouse_robot_task/warehouse_robot_task.egg-info/requires.txt
+../../build/warehouse_robot_task/warehouse_robot_task.egg-info/top_level.txt
+../../build/warehouse_robot_task/warehouse_robot_task.egg-info/zip-safe
+resource/warehouse_robot_task
+test/test_copyright.py
+test/test_flake8.py
+test/test_pep257.py
+warehouse_robot_task/__init__.py
+warehouse_robot_task/warehouse_mission.py

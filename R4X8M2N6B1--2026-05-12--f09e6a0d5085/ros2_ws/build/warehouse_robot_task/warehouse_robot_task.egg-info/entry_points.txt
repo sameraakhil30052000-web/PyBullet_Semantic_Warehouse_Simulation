@@ -1,0 +1,2 @@
+[console_scripts]
+warehouse_mission = warehouse_robot_task.warehouse_mission:main
